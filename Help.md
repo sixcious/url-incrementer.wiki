@@ -1,6 +1,6 @@
-# URL Incrementer User Guide
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/darku/128.png" width="128" height="128" title="URL Incrementer">
 
-![URL Incrementer](../_assets/img/darku/128.png?raw=true "URL Incrementer")
+# URL Incrementer User Guide
 
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/svg/urli.svg?sanitize=true" width="196" height="196" align="right">
 
