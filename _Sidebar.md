@@ -1,7 +1,7 @@
 - [Help and Support](#help-and-support)
 - [Infinite Scrolling](#infinite-scrolling-scroll-incrementing)
 - [Auto Incrementing](#auto-incrementing)
-- [Download Incrementing](#download-incrementing-multiple-page-downloading)
+- [Download Incrementing](#download-incrementing)
 - [URLI's Toolkit](#urlis-toolkit)
 - [Multi Incrementing](#multi-incrementing)
 - [Date Incrementing](#date-incrementing)
