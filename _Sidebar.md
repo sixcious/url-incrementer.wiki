@@ -4,7 +4,7 @@
 - [Download Incrementing](#download-incrementing)
 - [URLI's Toolkit](#urlis-toolkit)
 - [Multi Incrementing](#multi-incrementing)
-- [Date Incrementing](#date-time-incrementing)
+- [Date Time Incrementing](#date-time-incrementing)
 - [Error Skipping](#error-skipping)
 - [Saving URLs](#saving-urls)
 - [Shuffle URLs](#shuffle-urls)
