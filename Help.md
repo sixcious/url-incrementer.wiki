@@ -2,7 +2,7 @@
 
 # URL Incrementer User Guide
 
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/svg/urli.svg?sanitize=true" width="196" height="196" align="right">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/alt/urli-uncompressed.png" width="196" height="196" align="right" title="URLI">
 
 ## Help and Support
 Is something not working right, or is there a feature that you'd like to see in URLI?
