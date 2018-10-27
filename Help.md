@@ -1,5 +1,5 @@
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/darku/128.png" width="128" height="128" title="URL Incrementer">
-
+<br>
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/alt/urli-uncompressed.png" width="196" height="196" align="right" title="URLI">
 
 # Help and Support
@@ -23,7 +23,7 @@ Note that when Auto is enabled, you will not see error skipping or other action 
 
 Auto can be used with a variety of other features including Next/Prev, Multi, Shuffle, and Download (Auto Incrementer Downloader).
 
-# Download Incrementing (Multiple Page Downloading)
+# Download Incrementing
 You must first enable Download in the Options to see the Download (`DL`) toggle in the UI.
 Also, make sure the *Ask where to save each file* option is unchecked in your Browser Settings (usually found in the Downloads section) and that you're aware of your browser's default Downloads folder location.
 
@@ -115,7 +115,7 @@ This will perform a compounded increment, such that it starts from 1/1/1 and end
 
 You can use Multi Incrementing with AUTO and the Toolkit to generate links or open tabs. In these modes, it will either do a multi-simultaneous increment or a multi-range increment (if you edited the URL to have ranges).
 
-# Date Incrementing
+# Date Time Incrementing
 Increment dates and times in URLs by changing the `Base` to `Date Time` and providing a date format that is based on the selection!
 The "smallest" part of the date you selected will then be incremented.
 For example, if you selected a pattern like month/day/year, then day will be incremented by the interval.
@@ -198,13 +198,9 @@ You may notice a minor delay (~1 second) when incrementing with error skipping d
 ## An Error-Skipping Example
 You are on page=1 and increment with error skip set to 10. If the next 3 pages (page=2 thru page=4) don't exist, they'll be skipped and you'll be taken to the next valid page, page=5 automatically. If more than 10 consecutive pages don't exist, URLI will "give up" checking since error skip is set to 10, and take you to page=12. You can then manually increment again to repeat the process.
 
-## Important Note!
-You MUST have Enhanced Mode enabled to use Error Skipping in the following situations:
-1. On "Browser Error Pages" (e.g. the website didn't implement an error page, so the browser forwarded you to its own error page)
-2. When using the Popup or 1-Click Buttons
-3. With AUTO
-
-Finally, a few websites may not send an error code and instead "swallow" the error code, returning HTTP Response Code 200 ("OK") while still displaying a customized error page. Error Skipping won't work on these websites.
+## Error Skipping: An Important Note!
+1. You **must** have Enhanced Mode enabled in the Options to use Error Skipping
+2. Some websites may not send an error code and "swallow" it, instead returning HTTP Response Code 200 ("OK"), even while still displaying an error page. Error Skipping won't work on these websites.
 
 # Saving URLs
 You can save your favorite `URLs` and Increment Decrement settings for each of them (such as selection, interval, and base).
@@ -261,7 +257,7 @@ It shuffles the URLs you'll see next.
 For example, say you start Auto Incrementing at page=1 with a `Times` of `9`; every page from page=2 to page=10 will be shuffled randomly and you will be guaranteed to see each page only once -- just in a random order.
 Here's an example:
 
-    page=... 1,5,4,9,10,7,2,8,3,6
+    page=1,5,4,9,10,7,2,8,3,6
 
 You can also turn on `Auto Repeat` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But note that the starting URL (e.g. page=1) is not part of the shuffled URLs.
 
