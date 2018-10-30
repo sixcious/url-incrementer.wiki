@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/darku/128.png" width="128" height="128" title="URL Incrementer">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/128-default.png" width="128" height="128" title="URL Incrementer">
 <br>
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/alt/urli-uncompressed.png" width="196" height="196" align="right" title="URLI">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/urli-uncompressed.png" width="196" height="196" align="right" title="URLI">
 
 # Help and Support
 Is something not working right, or is there a feature that you'd like to see in URLI?
@@ -46,7 +46,6 @@ This is my own special toolkit used for testing URLI that has been "unlocked" an
 It lets you crawl URLs for response codes, open up to 100 incremented tabs at once, or generate a list of up to 10,000 incremented links.
 Click the `wrench` icon in the bottom-right area of the Popup to open or close it.
 The toolkit works with the URL and selection you have currently selected.
-Before using the toolkit, if you have an instance enabled, please clear it first by clicking the red `x` button, then close the Popup and re-enter it to avoid potential bugs.
 
 Crawl URLs will open a new window (except on Firefox for Android).
 You can leave the window minimized and continue multi-tasking while crawling.
@@ -250,16 +249,17 @@ Many extensions do not bother at least hashing your saved URLs or even discussin
 
 # Shuffle URLs
 Click the `red crossed-arrows` icon in the upper-right area of the Popup to turn this mode on.
-You can turn on Shuffle in Normal, Auto, or Toolkit modes.
+You can turn on Shuffle in Normal, Auto, or Toolkit modes (Shuffle does not work when using Next Prev actions).
 
 Think of this feature like how you would shuffle a deck of cards.
 It shuffles the URLs you'll see next.
 For example, say you start Auto Incrementing at page=1 with a `Times` of `9`; every page from page=2 to page=10 will be shuffled randomly and you will be guaranteed to see each page only once -- just in a random order.
 Here's an example:
 
-    page=1,5,4,9,10,7,2,8,3,6
+    page=5,4,9,10,7,2,8,3,6
 
-You can also turn on `Auto Repeat` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But note that the starting URL (e.g. page=1) is not part of the shuffled URLs.
+Please note that the starting URL (page=1) is not included in the shuffled array; just the incremented URLs.
+You can also turn on `Auto Repeat` mode at the same time and it will re-shuffle the URLs after it repeats and goes back to the starting URL. But since the starting URL (e.g. page=1) is not part of the shuffled URLs, you'll always know when it repeats and goes back to the start.
 
 Also, you can adjust the `Shuffle Limit` in the Options to set a max upper bound in Normal Incrementing mode, which will apply in both directions.
 For example, a `Shuffle Limit` of `1000` means URLI will pre-calculate and shuffle 500 incremented URLs and 500 decremented URLs (in relation to the starting URL).
@@ -270,22 +270,42 @@ URLI uses the [Durstenfeld algorithm](https://en.wikipedia.org/wiki/Fisher%E2%80
 # Bases and Custom Bases
 Bases are the "types" of numbers we can increment. Think of them like different alphabets. URLI can increment all sorts of bases, even your own made-up custom ones. :)
 
-The most common bases are:
-- 2 Binary - 0s and 1s! :)
-- 8 Octal - Not commonly used anymore 0-7
-- 10 Decimal - Our default number system from 0-9
-- 16 Hexadecimmal - 0-9 A-F Hex Colors, Hashing, Cryptography
-- 32 Hexatrigesimal - The full alphanumeric alphabet from 0-9 and A-Z (After 9, it goes to A, then every letter till Z and back to 0)
-- 62
-- 64 Base 64 Extremely popular, Hashing, Cryptography
+Some common bases are:
+- 2 Binary - 0s and 1s
+- 8 Octal - 0-7 Was popular, but is not commonly used anymore
+- 10 Decimal - 0-9 Our default number system
+- 16 Hexadecimmal - 0-9 A-F Used in Hex Colors, Hashing, Cryptography
+- 32 Hexatrigesimal - 0-9 A-Z The full alphanumeric alphabet (After 9, it goes to A, then every letter till Z and back to 0)
+- Base 62 - 0-9 A-Z a-z Similar to Hexatrigesimal except it also contains lowercase alphabet as well
+- Base 64 - Similar to Base 62 except additional characters are added like +/ Extremely popular, Hashing, Cryptography
 
 For a good visual showing bases 2-36, please see the [Table of Bases on Wikipedia](https://en.wikipedia.org/wiki/Table_of_bases).
 
 
 ## Custom Bases
-Change the `Base` to `Custom` and define a custom alphabet.
-Here are some common alphabets you can copy/paste into the `Alphabet` input:
+Change the `Base` to `Custom` and instantly define a custom alphabet to increment!
+The alphabet can contain non-number characters like !@#$%^&*()_+=-.
+You can even use normal alphabets and just exclude certain letters.
+The order of characters in the alphabet matters; also the first character is treated like "0" in our decimal number system.
+
+Example:
+Say you have defined a 5-character custom `Alphabet` of `aB!9?`. This is how it would look like when you start at `a` and increment with an interval of 1:
+
+    a  B  !  9  ?
+    Ba BB B! B9 B?
+    !a !B !! !9 !?
+    9a 9B 9! 99 9?
+    ?a ?B ?! ?9 ??
+    
+Did you notice how the `a` is treated almost like a `0` in our decimal number system?
+
+Here are some common bases you can copy/paste into the `Alphabet` input:
 
 Base 62
-Base 64 (+-)
-...
+`0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz`
+
+Base 64 (Standard Non-URL Friendly +/ Version Without = Padding)
+`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`
+
+Base 64 (Modified URL Friendly -_ Version Without = Padding)
+`ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`
