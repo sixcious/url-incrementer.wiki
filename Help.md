@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/img/128-dark.png" width="128" height="128" title="URL Incrementer">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/128-default.png" width="128" height="128" title="URL Incrementer">
 <br>
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/_assets/svg/urli.svg?sanitize=true" width="196" height="196" align="right" title="URLI">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/svg/urli.svg?sanitize=true" width="196" height="196" align="right" title="URLI">
 
 
 # Help and Support
@@ -285,7 +285,7 @@ For a good visual showing bases 2-36, please see the [Table of Bases on Wikipedi
 
 ## Custom Bases
 Change the `Base` to `Custom` and instantly define a custom alphabet to increment!
-The alphabet can contain non-number characters like !@#$%^&*()_+=-.
+The alphabet can contain special characters, including !@#$%^&*()_+=-.
 You can even use normal alphabets and just exclude certain letters.
 The order of characters in the alphabet matters; also the first character is treated like "0" in our decimal number system.
 
@@ -298,15 +298,13 @@ Say you have defined a 5-character custom `Alphabet` of `aB!9?`. This is how it 
     9a 9B 9! 99 9?
     ?a ?B ?! ?9 ??
     
-Did you notice how the `a` is treated almost like a `0` in our decimal number system?
-
 Here are some common bases you can copy/paste into the `Alphabet` input:
 
-Base 62
+Base 62  
 `0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz`
 
-Base 64 (Standard Non-URL Friendly +/ Version Without = Padding)
+Base 64 (Standard Non-URL Friendly +/ Version Without = Padding)  
 `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/`
 
-Base 64 (Modified URL Friendly -_ Version Without = Padding)
+Base 64 (Modified URL Friendly -_ Version Without = Padding)  
 `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_`
