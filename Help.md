@@ -16,9 +16,10 @@ If you are having issues getting URLI working, like the icon not showing up on y
 # Infinite Scrolling (Scroll Incrementing)
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
 
-Infinite Scrolling is the next level of incrementing! But because infinite scrolling is more complicated than the tab updating that URLI was built for, I'm working on a new extension called "Infy Scroll" that will have this functionality, so please look out for it soon!
+Infinite Scrolling is the next level of incrementing! But because infinite scrolling is more complicated than the tab updating that URLI was built for, I'm working on a new extension called **Infy Scroll** that will have this functionality, so please look out for it soon!
 <br>
-August 2020 Update: Infy Scroll is [now available for Chrome, Firefox, and Edge](https://github.com/roysix/infy-scroll).
+
+**Update: [Infy Scroll is now available for Chrome, Firefox, and Edge](https://github.com/roysix/infy-scroll).**
 
 # Auto Incrementing
 Just toggle on `AUTO` in the bottom-left area of the Popup to start an auto-incrementing session!
