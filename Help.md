@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/128-default.png" width="128" height="128" title="URL Incrementer">
 <br><br>
 
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/svg/urli.svg?sanitize=true" width="196" height="196" align="left" title="URLI">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/svg/urli.svg?sanitize=true" width="196" height="196" align="right" title="URLI">
 
 # Report a Problem
 Is something not working right, or is there a feature that you'd like to see in URLI?
@@ -10,7 +10,7 @@ Is something not working right, or is there a feature that you'd like to see in 
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/ea.png" width="180">
 
 #### Note About Incognito/Private Windows and Compatibility with Other Extensions
-If you are having issues getting URLI working, like the icon not showing up on your toolbar or the shortcut keys not working, please uninstall it and try to ensure you re-install URLI in a normal browser window (not in an incognito or private window). URLI has some limitations in those modes, especially in FireFox. As a last resort, try disabling other extensions and seeing if that helps. If you are using FireFox, please see this [support issue](https://github.com/roysix/url-incrementer/issues/3) for screenshots and detailed steps to try.
+If you are having issues getting URLI working, like the icon not showing up on your toolbar or the shortcut keys not working, please uninstall it and try to ensure you re-install URLI in a normal browser window (not in an incognito or private window). URLI has some limitations in those modes, especially in Firefox. As a last resort, try disabling other extensions and seeing if that helps. If you are using Firefox, please see this [support issue](https://github.com/roysix/url-incrementer/issues/3) for screenshots and detailed steps to try.
 
 # Infinite Scrolling (Scroll Incrementing)
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
