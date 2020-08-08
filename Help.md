@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/img/128-default.png" width="128" height="128" title="URL Incrementer">
 <br><br>
 
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/svg/urli.svg?sanitize=true" width="196" height="196" align="right" title="URLI">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/svg/urli.svg?sanitize=true" width="196" height="196" align="left" title="URLI">
 
 # Report a Problem
 Is something not working right, or is there a feature that you'd like to see in URLI?
