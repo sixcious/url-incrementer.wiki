@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/app/icon-dark.svg?sanitize=true" width="196" height="196" title="URL Incrementer">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/app/icon-dark.png" width="128" height="128" title="URL Incrementer">
 <br><br>
 
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/app/urli.svg?sanitize=true" width="196" height="196" align="left" title="URLI">
