@@ -1,3 +1,9 @@
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/app/icon-dark.png" width="128" height="128" align="left" title="URL Incrementer">
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/app/urli.svg?sanitize=true" width="196" height="196" align="left" title="URLI">
 
 ## Report a Problem
