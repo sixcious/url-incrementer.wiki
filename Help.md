@@ -1,12 +1,13 @@
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/urli.svg?sanitize=true" width="196" height="196" align="left" title="URLI">
+<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/urli.svg?sanitize=true" width="256" height="256" align="left" title="URLI">
 
 ## Report a Problem
 Is something not working right, or is there a feature that you'd like to see in URLI?
 ***Please, before leaving a low rating or review***, email me at the address below or [open an issue](https://github.com/roysix/url-incrementer/issues) on GitHub. I'll be notified about it immediately and reply to you with a fix as soon as I can!
 
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/x.png" width="180">
+<br><br><br>
 
-#### Note About Incognito/Private Windows and Compatibility with Other Extensions
+## Having Installation Issues?
 If you are having issues getting URLI working, like the icon not showing up on your toolbar or the shortcut keys not working, please uninstall it and try to ensure you re-install URLI in a normal browser window (not in an incognito or private window). URLI has some limitations in those modes, especially in Firefox. As a last resort, try disabling other extensions and seeing if that helps. If you are using Firefox, please see this [support issue](https://github.com/roysix/url-incrementer/issues/3) for screenshots and detailed steps to try.
 
 ## Infinite Scrolling (Scroll Incrementing)
