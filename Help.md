@@ -14,6 +14,14 @@ I'll be notified about it immediately and reply to you with a fix as soon as I c
 ## Having Installation Issues?
 If you are having issues getting URLI working, like the icon not showing up on your toolbar or the shortcut keys not working, please uninstall it and try to ensure you re-install URLI in a normal browser window (not in an incognito or private window). URLI has some limitations in those modes, especially in Firefox. As a last resort, try disabling other extensions and seeing if that helps. If you are using Firefox, please see this [support issue](https://github.com/roysix/url-incrementer/issues/3) for screenshots and detailed steps to try.
 
+## Android Support
+Chrome and Edge for Android currently don't support extensions; however, URLI can work on Android using the Firefox Nightly browser!
+
+Here's how:
+1. Install [Firefox Nightly from the Google Play Store](https://play.google.com/store/apps/details?id=org.mozilla.fenix)
+2. Follow the directions in this [Blog Post](https://blog.mozilla.org/addons/2020/09/29/expanded-extension-support-in-firefox-for-android-nightly/) and create a Firefox Account with a `Collection` of your favorite extensions
+3. Add [URL Incrementer](https://addons.mozilla.org/firefox/addon/url-incrementer/) to your `Collection` and then install it in Firefox Nightly using the above directions
+
 ## Infinite Scrolling (Scroll Incrementing)
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
 
