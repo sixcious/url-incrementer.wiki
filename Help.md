@@ -22,9 +22,9 @@ Here's how:
 2. Follow the directions in this [Blog Post](https://blog.mozilla.org/addons/2020/09/29/expanded-extension-support-in-firefox-for-android-nightly/) and create a Firefox Account with a `Collection` of your favorite extensions
 3. Add [URL Incrementer](https://addons.mozilla.org/firefox/addon/url-incrementer/) to your `Collection` and then install it in Firefox Nightly using the above directions
 
-After you install it, you can access it by clicking Firefox Nightly's Browser Menu (`Three Dots`), then `Add-ons >`, then touch/tap the extension name. Just note that when using Extensions on Android, the `Popup Window` you normally see on Desktop browsers will always open in a "Blank Tab." However, the buttons you touch and the settings you set in this "Blank Tab" will take effect on the tab you had originally launched the extension in. Just touch the `Back Arrow` or swipe left to return to the original tab to see the result of the action you just performed.
+After you install it, you can access it by clicking Firefox Nightly's Browser Menu (`Three Dots`), then `Add-ons >`, then touch/tap the extension name. Just note that when using Extensions on Android, the `Popup Window` you normally see on Desktop browsers will always open in a "New Tab." However, the buttons you touch and the settings you set in this "New Tab" will take effect on the tab you had originally launched the extension in. Just touch the `Back Arrow` or swipe left to return to the original tab to see the result of the action you just performed.
 
-Note: If you find the "Blank Tab" behavior to be too jarring, and if you only need to do basic incrementing/decrementing, you can install the [1-Click Increment/Decrement Buttons](https://addons.mozilla.org/firefox/addon/url-increment-button/) instead and directly increment just via the Browser Menu (`Three Dots`).
+Note: If you find the "New Tab" behavior to be too jarring, and if you only need to do basic incrementing/decrementing, you can install the [1-Click Increment/Decrement Buttons](https://addons.mozilla.org/firefox/addon/url-increment-button/) instead and directly increment just via the Browser Menu (`Three Dots`).
 
 ## Infinite Scrolling (Scroll Incrementing)
 <img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
