@@ -1,5 +1,5 @@
 - [Report a Problem](#report-a-problem)
-- [Installation Issues?] (#having-installation-issues)
+- [Installation Issues?](#having-installation-issues)
 - [Android Support](#android-support)
 - [Infinite Scrolling](#infinite-scrolling-scroll-incrementing)
 - [Auto Incrementing](#auto-incrementing)
