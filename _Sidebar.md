@@ -1,4 +1,6 @@
 - [Report a Problem](#report-a-problem)
+- [Installation Issues?] (#having-installation-issues)
+- [Android Support](#android-support)
 - [Infinite Scrolling](#infinite-scrolling-scroll-incrementing)
 - [Auto Incrementing](#auto-incrementing)
 - [Download Incrementing](#download-incrementing)
