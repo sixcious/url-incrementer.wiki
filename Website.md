@@ -1,1 +1,1 @@
-Looking for URL Incrementer? It's right here on GitHub.
+URL Incrementer is right here on GitHub!
