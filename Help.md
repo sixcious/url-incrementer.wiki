@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/sixcious/url-incrementer/master/assets/urli.svg?sanitize=true" width="256" height="256" align="left" title="URLI">
+<img src="https://raw.githubusercontent.com/sixcious/url-incrementer/main/assets/urli.svg?sanitize=true" width="256" height="256" align="left" title="URLI">
 
 ## Report a Problem
 Is something not working right, or is there a feature that you'd like to see in Infy?
@@ -27,12 +27,12 @@ After you install it, you can access it by clicking Firefox Nightly's Browser Me
 Note: If you find the "New Tab" behavior to be too jarring, and if you only need to do basic incrementing/decrementing, you can install the [1-Click Increment/Decrement Buttons](https://addons.mozilla.org/firefox/addon/url-increment-button/) instead and directly increment just via the Browser Menu (`Three Dots`).
 
 ## Infinite Scrolling (Scroll Incrementing)
-<img src="https://raw.githubusercontent.com/roysix/url-incrementer/master/assets/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
+<img src="https://raw.githubusercontent.com/sixcious/url-incrementer/main/assets/infinity.svg?sanitize=true" height="75" align="left" title="Infy Scroll">
 
 Infinite Scrolling is the next level of incrementing! But because infinite scrolling is more complicated than the tab updating that URLI was built for, I'm working on a new extension called **Infy Scroll** that will have this functionality, so please look out for it soon!
 <br>
 
-**Update: [Infy Scroll is now available for Chrome, Firefox, and Edge](https://github.com/roysix/infy-scroll).**
+**Update: [Infy Scroll is now available for Chrome, Firefox, and Edge](https://github.com/sixcious/infy-scroll).**
 
 ## Auto Incrementing
 Just toggle on `AUTO` in the bottom-left area of the Popup to start an auto-incrementing session!
@@ -304,7 +304,6 @@ Some common bases are:
 - Base 64 - Similar to Base 62 except additional characters are added like +/ Extremely popular, Hashing, Cryptography
 
 For a good visual showing bases 2-36, please see the [Table of Bases on Wikipedia](https://en.wikipedia.org/wiki/Table_of_bases).
-
 
 #### Custom Bases
 Change the `Base` to `Custom` and instantly define a custom alphabet to increment!
