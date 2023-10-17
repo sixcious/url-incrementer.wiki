@@ -13,5 +13,5 @@ You can make URLI work with local files on your computer. First, you need to giv
 3. Check `Allow access to file URLs`
 
 #### Firefox
-Unfortunately, local files in Firefox cannot be supported due to this bug on Mozilla's end:  
+Unfortunately, local files in Firefox aren't currently supported due to this bug on Bugzilla:  
 https://bugzilla.mozilla.org/show_bug.cgi?id=1266960
