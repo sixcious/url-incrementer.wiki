@@ -1,4 +1,4 @@
-You can make URLI work with local files on your computer. First, you need to give it permission to do so in your Browser's Extension Options. The steps differ depending on the browser you are using:
+You can make the app work locally with your own files offline. First, you need to give it permission to do so in your Browser's Extension Options. The steps differ depending on the browser you are using:
 
 ## Setting Up Permissions
 
@@ -13,5 +13,5 @@ You can make URLI work with local files on your computer. First, you need to giv
 3. Check `Allow access to file URLs`
 
 #### Firefox
-Unfortunately, local files in Firefox aren't currently supported due to this bug on Bugzilla:  
+Unfortunately, local files on Firefox are not yet supported due to the following bug on Bugzilla:  
 https://bugzilla.mozilla.org/show_bug.cgi?id=1266960
