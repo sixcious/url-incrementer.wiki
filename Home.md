@@ -15,6 +15,4 @@ You can also ask (or help answer!) questions by joining the Discord. If you need
 - [Discord](https://discord.gg/wx3ztrFTGU)
 - [Stack Overflow](https://stackoverflow.com/)
 
-
-
 Thanks for using URLI. ❤️ 
