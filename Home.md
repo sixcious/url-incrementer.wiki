@@ -1,9 +1,8 @@
 Welcome to the URL Incrementer Help Guide!
 
 ### Getting Started
-1. Learn how to [Save URLs](https://github.com/sixcious/url-incrementer/wiki/Saves)
-2. Learn about [Selectors and XPath](https://github.com/sixcious/url-incrementer/wiki/Paths)
-3. Allow Access to [Private or Incognito Windows](https://github.com/sixcious/url-incrementer/wiki/Private-Windows) or [Local Files](https://github.com/sixcious/url-incrementer/wiki/Local-Files) **(Optional)**
+1. Learn about [Selectors and XPath](https://github.com/sixcious/url-incrementer/wiki/Paths)
+2. Allow Access to [Private or Incognito Windows](https://github.com/sixcious/url-incrementer/wiki/Private-Windows) or [Local Files](https://github.com/sixcious/url-incrementer/wiki/Local-Files) **(Optional)**
 
 ### Report an Issue
 Is there a question you can't find the answer to, or is something not working right? Or is there a feature that you'd like to see? Please, before leaving a low rating or review, feel free to [open an issue](https://github.com/sixcious/url-incrementer/issues). I'll be notified about it immediately and reply to you with a fix as soon as I can!
