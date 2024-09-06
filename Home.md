@@ -3,7 +3,7 @@ Welcome to the URL Incrementer Help Guide!
 (This Help Guide is still in-progress; apologies for the inconvenience.)
 
 ### Getting Started
-1. Learn about [Actions](https://github.com/sixcious/downloadyze/wiki/Actions)
+1. Learn about [Actions](https://github.com/sixcious/url-incrementer/wiki/Actions)
 2. Learn about [Paths](https://github.com/sixcious/url-incrementer/wiki/Paths)
 3. Allow Access to [Private Windows](https://github.com/sixcious/url-incrementer/wiki/Private-Windows) or [Local Files](https://github.com/sixcious/url-incrementer/wiki/Local-Files) **(Optional)**
 
