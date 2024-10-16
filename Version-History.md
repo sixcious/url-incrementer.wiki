@@ -1,5 +1,3 @@
-# Version History
-
 ## Version 6.0
 **The Sixth Addition**  
 *Released on 09/01/2024*
