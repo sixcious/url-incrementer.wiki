@@ -1,5 +1,7 @@
 Saving URLs lets you save your own custom settings for any of your favorite websites. The app will remember the settings you saved and will auto-activate itself using those settings.
 
+<img src="https://github.com/user-attachments/assets/dbc91b51-2533-4532-9b2b-dbede3d005dc" height="100">
+
 _Tip: Whenever you visit a Saved URL, you will always see a star icon appear in the top-right corner of the Popup UI Window as shown above. You can hover the icon to see more details about the Save, such as its ID._
 
 ## Adding Saves
