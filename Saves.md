@@ -93,3 +93,54 @@ Here's an example of a save:
   "url": "^https://www\\.example\\.com"
 }
 ````
+
+## Save Keys and Values
+
+#### Metadata
+
+| Key | Type | Examples | Description
+| - | - | - | -
+| id  | Number | `1` | The id of the save, sequenced in the order of creation
+| date | String | `"2022-12-22T16:09:42.920Z"` | The date the save was created or last updated (Optional)
+| action | String | `"next"` `"prev"` `"increment"`<br>`"click"` `"list"` | The action to perform
+| url | String | `"https://www.example.com"`<br>`"*example.com*"`<br>`"^https?://www\\.example\\.com"` | The URL to activate on; either a pattern, regular expression (regex), or exact url
+| type | String | `"pattern"` `"regex"` `"exact"` | The type of url you are saving (Optional, defaults to regex if omitted)
+| name | String | `"My Save"` | The name or title of the save (Optional)
+| comment | String | `"My comment."` | A comment or note about the save (Optional)
+
+#### Next Link Action
+Note: Prev Link properties are the same as next link, just replace "next" with "prev" if needed.
+
+| Key | Type | Examples | Description
+| - | - | - | -
+| nextLink | String | `"[rel='next']"`<br>`"//*[@rel='next']"` | The Next Link Path (Selector or XPath)
+| nextLinkType | String | `"selector"`<br>`"xpath"` | The Next Link Path's type (Optional, as the path type will be auto detected if this is omitted)
+| nextLinkProperty | Array | `["href"]` | The property (can be a single property or multiple nested ones) of the next link element that contains the link (Optional, defaults to `["href"]`) [May be removed in the future]
+| nextLinkKeyword | Boolean<br>String | `true`<br>`"self attribute equals next>"` | If the save uses keywords to find the next link, this can be a Boolean (e.g. `true`) to indicate to use the globally defined keywords or a String to target a specific keyword in the format of `"relationship type subtype keyword"` (Optional, defaults to `false`)
+
+#### Click Element Action
+
+| Key | Type | Examples | Description
+| - | - | - | -
+| clickElement | String | `"body > button"`<br>`"//body/button"` | The Click Element Path (Selector or XPath)
+| clickElementType | String | `"selector"` `"xpath"` | The Click Element Path's type (Optional, as the path type will be auto detected if this is omitted)
+
+#### Increment URL Action
+
+| Key | Type | Examples | Description
+| - | - | - | -
+| interval | Number | `1` | The amount to increment by, can be a negative number to decrement
+| selectionStart | Number | `30` | The selection's starting position in the URL (Applies only to Exact Saves)
+| selectionEnd | Number | `0` | The selection's ending position in the URL (from right to left) (Applies only to Exact Saves)
+| selectionStrategy | String | `"smart"` `"lastnumber"`<br>`"firstnumber"` `"custom"` | The strategy to select the part of the URL to increment (Applies only to Pattern/Regex Saves)
+| selectionCustom | | 
+| base  | Number<br>String | `10` `16` `"date"`<br>`"decimal"` `"roman"` `"custom"` | The selection's base type, can be a base number between 1-36, or a string for more complex bases (10 is the default and represents regular decimal numbers)
+| baseCase | String | `"lowercase"` `"uppercase"` | If incrementing bases that include letters, indicates whether they should be lowercase or uppercase in the URL (Optional, applies only when base is 11-36)
+| errorSkip | Number |`10` | The maximum number of times to skip past pages that return error codes, such as 404 or redirects (Optional, defaults to 0)
+| shuffleURLs | Boolean | `true` | Whether to shuffle the next URLs (Optional, defaults to false)
+
+#### URL List Action
+
+| Key | Type | Examples | Description
+| - | - | - | -
+| list | Array | `["https://www.ex.com/1", "https://www.ex.com/2"]` | The array of URL strings the list comprises of
