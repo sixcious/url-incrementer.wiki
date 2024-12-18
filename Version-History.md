@@ -1,5 +1,13 @@
+## Version 6.1
+*Released on 12/18/2024*
+
+- Increment on Protected Browser Pages
+- Improved Increment Selection Algorithm
+- New Pattern Auto Detect Algorithm
+- New Neutral UI Color Theme
+- New Auto Pause Button Option
+
 ## Version 6.0
-**The Sixth Addition**  
 *Released on 09/01/2024*
 
 - New UI using Material Design
