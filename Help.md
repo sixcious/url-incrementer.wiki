@@ -1,1 +1,0 @@
-The Help Guide is now [here](https://github.com/sixcious/url-incrementer/wiki).
