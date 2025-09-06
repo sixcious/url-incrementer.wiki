@@ -1,3 +1,11 @@
+## Version 7
+*Released on 09/05/2025*
+
+- Improved Auto-handling when an action doesn't reload the next page (for example, when incrementing hashes [#] in URLs)
+- New Auto Notification option
+- The Element Picker now persists highlighting an element
+- The Click Element Auto Detect option is now unlocked for you
+
 ## Version 6.1
 *Released on 12/18/2024*
 
