@@ -20,6 +20,7 @@ You can enter paths to find the following elements:
 1. Next Link
 2. Prev Link
 3. Click Element
+4. Page Element (applies to Infy Scroll only)
 
 ## What Are Selectors and XPath?
 Both path types accomplish the same thing and help you tell the browser how to find and select an element on the page, but each has its own syntax and features.
@@ -38,16 +39,17 @@ This isn't important to understand for beginners, but you will notice that the X
 
 #### ID
 This path selects an `a` (anchor) element with the id of `foo`:
-- Selector: `a#foo`
-- XPath: `//a[@id='foo']` or `id('foo')`
+- Selector: `a#foo` or `a[id='foo']`
+- XPath: `id('foo')` or `//a[@id='foo']`
 
 #### Class
 This path selects an `a` element with the class name of `foo`:
-- Selector: `a.foo`
+- Selector: `a.foo` or `a[class='foo']`
 - XPath: `//a[@class='foo']`
 
-#### Attribute Contains (XPath Only)
+#### Attribute Contains
 This path selects an `a` element that contains the class `foo` (amongst other class names). Note that you could replace `class` with a different attribute or property.
+- Selector: a[class*='foo']
 - XPath: `//a[contains(@class, 'foo')]`
 
 #### Text Equals (XPath Only)
@@ -64,12 +66,12 @@ This path selects a `span`'s next sibling, an `a` element. Selecting the next si
 - XPath: `//span[@class='current']/following-sibling::a`
 
 #### Last Sibling
-Consider a situation where you have a series of `a` elements in a paginated list that have no unique attribute designating the next link other than the next link always being the last element in the subtree. This can be achieved by using XPath's `last()` function or CSS Selector's `:last-child` or `:last-of-type` pseudo classes:
-- XPath: `//div[@class='pagination-list']/a[last()]`
+Consider a situation where you have a series of `a` elements in a paginated list that have no unique attribute designating the next link other than the next link always being the last element in the subtree. This can be achieved by using CSS Selector's `:last-child` or `:last-of-type` pseudo classes or  XPath's `last()` function:
 - Selector: `div.pagination-list > a:last-child`
+- XPath: `//div[@class='pagination-list']/a[last()]`
 
-#### Parent that contains a specific child (XPath Only)
-This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element. CSS Selectors can only target the child itself (not the parent), so we need to leverage XPath for this.
+#### Parent that contains a specific child
+This is more of an advanced topic, but you may need to write a path that targets a parent element that contains a child element.
 
 For example, consider a list of paginated links like `1 2 3 4`. This is a list (`ul`), with each list item (`li`) containing the link (`a`). The HTML looks like this:
 
@@ -90,32 +92,37 @@ For example, consider a list of paginated links like `1 2 3 4`. This is a list (
 </ul>
 ````
 
-We want to target the `li` parent that has the `a` child with the class `current-page`. In this case, that would be the first `li` (Page 1). To do this, we can write our XPath like so:
+We want to target the `li` parent that has the `a` child with the class `current-page`. In this case, that would be the first `li` (Page 1). To do this, we can write our path like so:
+- Selector: `li:has(> a.current-page)`
 - XPath: `//li[./a[@class='current-page']]`
 
 Taking this a step further, to make this more useful, let's say we want to write a path that goes to the next `li`'s `a`, so that it targets the next page. In other words, if the current page is Page 1, then it will give us Page 2. This can be done like so:
+- Selector: `li:has(> a.current-page) + li > a`
 - XPath: `//li[./a[@class='current-page']]/following-sibling::li[1]/a`
 
-Finally, what if the `a` is not a direct child of the `li` (instead, the `li` has a `div` that contains the `a`)? Simply add two backslashes before the `a` instead of one like so:
+Finally, what if the `a` is not a direct child of the `li` (instead, the `li` has a `div` that contains the `a`)? If Selector, omit the `>` and if XPath, simply add two backslashes before the `a` instead of one like so:
+- Selector: `li:has(a.current-page)`
 - XPath: `//li[.//a[@class='current-page']]`
 
-#### Parent that doesn't contain a specific child (XPath Only)
+#### Parent that doesn't contain a specific child
 This is the opposite of the above and selects a parent `li` that doesn't contain a `a` child with the class of `current-page`.
+- Selector: `li:not(:has(a.current-page))`
 - XPath: `//li[not(.//a[@class='current-page'])]`
 
 #### Element A, but not B
-This is not common, but you may run into a situation where you want to append certain elements, but not others (say, an ad or a repetitive element like a footer that is part of the Page Element Path). For example, consider a situation where you want to append the following `content` div, but only the divs inside of it that don't have the class `ad`:
+This is not common, but you may run into a situation where you want to target specific elements, but not others (say, an ad or a repetitive element like a footer). For example, consider a situation where you want to target the `div` elements inside the following `section`, but only the `div`s that don't have the class `ad`:
 
 ````html
-<div id="content">
+<section id="section">
   <div class="ad"></div>
   <div>...</div>
   <div>...</div>
   <div>...</div>
-</div>
+</section>
 ````
 
-With XPath, you can do this using the `not()` function. Here's an example:
+With both Selector and XPath, you can do this using the `not()` function. Here's an example:
+- Selector: #content > *:not(.ad)
 - XPath: `//id('content')/*[not(self::div[contains(@class, 'ad')])]`
 
 ## XPath and Multiple Matches
